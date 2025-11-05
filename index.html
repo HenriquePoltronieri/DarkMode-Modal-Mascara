@@ -4,10 +4,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Atividade Javascript - Darkmode e Modal</title>
+    <title>Atividade Javascript - Darkmode, Modal e Mascaras</title>
+
     <link rel="stylesheet" href="src/styles/style.css">
     <link rel="stylesheet" href="src/styles/switch-dark-mode.css">
+
     <script src="src/scripts/dark-mode.js" defer></script>
+    <script src="src/scripts/modal.js"></script>
     <script src="src/scripts/mascaras.js" defer></script>
 </head>
 
@@ -53,20 +56,43 @@
     <dialog id="dialog" class="modal">
         <div class="modal-content">
             <span class="close-button" onclick="closeModal()">&times;</span>
-            <p>
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin consequat egestas lorem, sed dictum orci
-                viverra ac. Fusce sed venenatis risus. Nullam condimentum, ligula vel semper volutpat, lectus erat
-                ullamcorper arcu, ac tempor ex lectus eget ipsum. Pellentesque rhoncus dolor faucibus est suscipit, non
-                consectetur augue dapibus. Aenean rutrum lobortis diam vel elementum. Curabitur pharetra dolor ligula,
-                sit amet scelerisque neque pretium quis. Vestibulum sem est, mattis in consectetur non, condimentum ac
-                justo. Nam sed tincidunt quam. Etiam lectus quam, hendrerit ac lobortis vitae, congue ut odio. Nam
-                mattis ligula tempor luctus lacinia. Nam consectetur ligula bibendum lacus molestie, at mattis sem
-                gravida. In nec justo non quam sollicitudin dapibus ac vel massa. Nullam a rhoncus turpis. Mauris eu
-                luctus nunc. Aenean massa lorem, varius in ligula nec, laoreet sagittis dui. Aenean ac nibh quis ligula
-                venenatis aliquet.
-            </p>
+            <div>
+                <form action="">
+                    <label for="nome">Nome:</label>
+                    <input class="input" type="text" id="nome" name="nome" required>
+
+                    <label for="endereco">Endereço:</label>
+                    <input class="input" type="text" id="endereco" name="endereco" required>
+
+                    <label for="numero">Número:</label>
+                    <input class="input" type="number" id="numero" name="numero" required>
+
+                    <label for="cpf">CPF:</label>
+                    <input class="input" type="number" id="cpf" name="cpf" required>
+
+                    <label for="idade">Idade:</label>
+                    <input class="input" type="number" id="idade" name="idade" required>
+
+                    <label for="rg">RG:</label>
+                    <input class="input" type="number" id="rg" name="rg" required>
+
+                    <div id="btn">
+                        <button class="btn" type="submit">Enviar</button>
+                    </div>
+                </form>
+
+            </div>
         </div>
     </dialog>
+
+    <!-- 
+    Nome:
+    Endereço:
+    Telefone: requer mascara*
+    CPF: requer mascara*
+    Idade:
+    RG: requer mascara* 
+    -->
 
     <footer id="container-footer">
         <p> Todos os direitos reservados &copy; 2025 Henrique Poltronieri</p>
